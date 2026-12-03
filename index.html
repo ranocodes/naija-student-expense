@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naija Students Expense Tracker</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h2>My budget</h2>
+        <p>manage your money as a university student.</p>
+      </header>
+      <section class="budget-section">
+        <h2>My Budget</h2>
+        <input type="number" id="budget" placeholder="Enter your budget" />
+        <button id="budget-btn">Set Budget</button>
+      </section>
+      <section class="summary">
+        <div class="summary-card">
+          <h3>Total Budget</h3>
+          <p id="total-budget">₦0</p>
+        </div>
+        <div class="summary-card">
+          <h3>Total Expenses</h3>
+          <p id="total-expenses">₦0</p>
+        </div>
+        <div class="summary-card">
+          <h3>Remaining</h3>
+          <p id="remaining-budget">₦0</p>
+        </div>
+      </section>
+      <section class="expense-section">
+        <h2>Add New Expense</h2>
+        <form id="expense-form">
+          <input
+            type="text"
+            placeholder="Expense description"
+            id="description"
+            required
+          />
+          <input
+            type="number"
+            id="amount"
+            placeholder="Amount (₦)"
+            min="1"
+            required
+          />
+
+          <select id="category" required>
+            <option value="">Select Category</option>
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="School Fees">School Fees</option>
+            <option value="Data">Data</option>
+            <option value="Accommodation">Accommodation</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <select id="payment" required>
+            <option value="">Payment Method</option>
+            <option value="Cash">Cash</option>
+            <option value="Transfer">Bank Transfer</option>
+            <option value="POS">POS</option>
+          </select>
+
+          <button type="submit">Add Expense</button>
+        </form>
+      </section>
+      <section class="history-section">
+        <h2>Expense History</h2>
+        <div id="expense-list">
+          <p>No expenses added yet.</p>
+        </div>
+      </section>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
